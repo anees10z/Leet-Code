@@ -129,6 +129,7 @@ Leet Code Problems Solutions
 | [3875-construct-uniform-parity-array-i](https://github.com/anees10z/Leet-Code/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/anees10z/Leet-Code/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/anees10z/Leet-Code/tree/master/3904-smallest-stable-index-ii) |
+| [4020-elevator-requests-i](https://github.com/anees10z/Leet-Code/tree/master/4020-elevator-requests-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -199,6 +200,7 @@ Leet Code Problems Solutions
 | [3498-reverse-degree-of-a-string](https://github.com/anees10z/Leet-Code/tree/master/3498-reverse-degree-of-a-string) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/anees10z/Leet-Code/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/anees10z/Leet-Code/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [4020-elevator-requests-i](https://github.com/anees10z/Leet-Code/tree/master/4020-elevator-requests-i) |
 ## Divide and Conquer
 |  |
 | ------- |
