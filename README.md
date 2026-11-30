@@ -273,6 +273,7 @@ Leet Code Problems Solutions
 | [3870-count-commas-in-range](https://github.com/anees10z/Leet-Code/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/anees10z/Leet-Code/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/anees10z/Leet-Code/tree/master/3875-construct-uniform-parity-array-i) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/anees10z/Leet-Code/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Stack
 |  |
 | ------- |
@@ -309,6 +310,7 @@ Leet Code Problems Solutions
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/anees10z/Leet-Code/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1903-largest-odd-number-in-string](https://github.com/anees10z/Leet-Code/tree/master/1903-largest-odd-number-in-string) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/anees10z/Leet-Code/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/anees10z/Leet-Code/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Counting
 |  |
 | ------- |
