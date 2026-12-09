@@ -271,6 +271,7 @@ Leet Code Problems Solutions
 | [1979-find-greatest-common-divisor-of-array](https://github.com/anees10z/Leet-Code/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/anees10z/Leet-Code/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/anees10z/Leet-Code/tree/master/2235-add-two-integers) |
+| [2652-sum-multiples](https://github.com/anees10z/Leet-Code/tree/master/2652-sum-multiples) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/anees10z/Leet-Code/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/anees10z/Leet-Code/tree/master/3360-stone-removal-game) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/anees10z/Leet-Code/tree/master/3370-smallest-number-with-all-set-bits) |
