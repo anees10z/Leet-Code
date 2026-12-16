@@ -516,6 +516,7 @@ Leet Code Problems Solutions
 | [0183-customers-who-never-order](https://github.com/anees10z/Leet-Code/tree/master/0183-customers-who-never-order) |
 | [0184-department-highest-salary](https://github.com/anees10z/Leet-Code/tree/master/0184-department-highest-salary) |
 | [0185-department-top-three-salaries](https://github.com/anees10z/Leet-Code/tree/master/0185-department-top-three-salaries) |
+| [0595-big-countries](https://github.com/anees10z/Leet-Code/tree/master/0595-big-countries) |
 ## Prefix Sum
 |  |
 | ------- |
