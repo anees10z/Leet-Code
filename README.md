@@ -120,6 +120,7 @@ Leet Code Problems Solutions
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anees10z/Leet-Code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/anees10z/Leet-Code/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/anees10z/Leet-Code/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/anees10z/Leet-Code/tree/master/2104-sum-of-subarray-ranges) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/anees10z/Leet-Code/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/anees10z/Leet-Code/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/anees10z/Leet-Code/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -316,6 +317,7 @@ Leet Code Problems Solutions
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/anees10z/Leet-Code/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anees10z/Leet-Code/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/anees10z/Leet-Code/tree/master/2000-reverse-prefix-of-word) |
+| [2104-sum-of-subarray-ranges](https://github.com/anees10z/Leet-Code/tree/master/2104-sum-of-subarray-ranges) |
 | [2390-removing-stars-from-a-string](https://github.com/anees10z/Leet-Code/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anees10z/Leet-Code/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String Matching
@@ -641,6 +643,7 @@ Leet Code Problems Solutions
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/anees10z/Leet-Code/tree/master/0496-next-greater-element-i) |
+| [2104-sum-of-subarray-ranges](https://github.com/anees10z/Leet-Code/tree/master/2104-sum-of-subarray-ranges) |
 ## Memoization
 |  |
 | ------- |
