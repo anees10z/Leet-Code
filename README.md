@@ -80,6 +80,7 @@ Leet Code Problems Solutions
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/anees10z/Leet-Code/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/anees10z/Leet-Code/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/anees10z/Leet-Code/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/anees10z/Leet-Code/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/anees10z/Leet-Code/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anees10z/Leet-Code/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/anees10z/Leet-Code/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -261,6 +262,7 @@ Leet Code Problems Solutions
 | [0009-palindrome-number](https://github.com/anees10z/Leet-Code/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/anees10z/Leet-Code/tree/master/0050-powx-n) |
 | [0067-add-binary](https://github.com/anees10z/Leet-Code/tree/master/0067-add-binary) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/anees10z/Leet-Code/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/anees10z/Leet-Code/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/anees10z/Leet-Code/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/anees10z/Leet-Code/tree/master/0319-bulb-switcher) |
@@ -305,6 +307,7 @@ Leet Code Problems Solutions
 | [0094-binary-tree-inorder-traversal](https://github.com/anees10z/Leet-Code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/anees10z/Leet-Code/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/anees10z/Leet-Code/tree/master/0145-binary-tree-postorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/anees10z/Leet-Code/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/anees10z/Leet-Code/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/anees10z/Leet-Code/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/anees10z/Leet-Code/tree/master/0232-implement-queue-using-stacks) |
