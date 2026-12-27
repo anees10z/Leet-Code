@@ -57,6 +57,7 @@ Leet Code Problems Solutions
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/anees10z/Leet-Code/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/anees10z/Leet-Code/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anees10z/Leet-Code/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/anees10z/Leet-Code/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -222,6 +223,7 @@ Leet Code Problems Solutions
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/anees10z/Leet-Code/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/anees10z/Leet-Code/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/anees10z/Leet-Code/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/anees10z/Leet-Code/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/anees10z/Leet-Code/tree/master/4020-elevator-requests-i) |
 ## Divide and Conquer
 |  |
@@ -301,6 +303,7 @@ Leet Code Problems Solutions
 | [3870-count-commas-in-range](https://github.com/anees10z/Leet-Code/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/anees10z/Leet-Code/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/anees10z/Leet-Code/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/anees10z/Leet-Code/tree/master/3894-traffic-signal-color) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/anees10z/Leet-Code/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Stack
 |  |
