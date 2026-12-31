@@ -685,4 +685,8 @@ Leet Code Problems Solutions
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/anees10z/Leet-Code/tree/master/0319-bulb-switcher) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/anees10z/Leet-Code/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
