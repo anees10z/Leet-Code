@@ -204,6 +204,7 @@ Leet Code Problems Solutions
 | [0209-minimum-size-subarray-sum](https://github.com/anees10z/Leet-Code/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/anees10z/Leet-Code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/anees10z/Leet-Code/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/anees10z/Leet-Code/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/anees10z/Leet-Code/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/anees10z/Leet-Code/tree/master/0852-peak-index-in-a-mountain-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/anees10z/Leet-Code/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -691,4 +692,8 @@ Leet Code Problems Solutions
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/anees10z/Leet-Code/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anees10z/Leet-Code/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
